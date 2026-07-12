@@ -132,7 +132,7 @@ flowchart TD
     B --> C[L4a: JWT Auth]
     C --> D[L4b: Rate Limiting<br/>20 req/min]
     D --> E[L6: Token Budget<br/>100k/day]
-    E --> F[L5: Input Restructuring<br/>truncate >3k | summarize >6k]
+    E --> F["L5: Input Restructuring<br/>truncate >3k | summarize >6k"]
     F --> G[L2: Input Guard<br/>llm-guard scan]
     G --> H[L7a: Content Moderation<br/>+ PII Redaction]
     H --> I[LangGraph Invoke]
